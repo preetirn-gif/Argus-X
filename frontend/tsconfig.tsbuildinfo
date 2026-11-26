@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/identitybadge.tsx","./src/components/layout.tsx","./src/components/trajectoryviewer.tsx","./src/pages/analyticspage.tsx","./src/pages/dashboardpage.tsx","./src/pages/reportspage.tsx","./src/pages/trackspage.tsx","./src/pages/videospage.tsx","./src/types/api.ts"],"version":"5.9.3"}
